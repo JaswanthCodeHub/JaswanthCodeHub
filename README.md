@@ -1,16 +1,19 @@
-## Hi there 👋
+# Vemuri Jaswanth
 
-<!--
-**JaswanthCodeHub/JaswanthCodeHub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science & Engineering student | Backend development and browser tools**
 
-Here are some ideas to get you started:
+I build REST APIs with Node.js, Express, and SQLite. My recent projects cover JWT authentication, SQL joins, and browser tools backed by Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+| Project | What it does |
+| --- | --- |
+| [Backend Development Lab](https://github.com/JaswanthCodeHub/backend_lab) | Coursework focused on Express APIs and relational databases. [Lab 04](https://github.com/JaswanthCodeHub/backend_lab/tree/main/lab-04) implements registration and login with bcrypt password hashing and JWTs. |
+| [CostumeCloset Theatre](https://github.com/JaswanthCodeHub/CostumeClosetTheatre) | Team project that manages actors, costumes, and hire records. The API supports costume search and date-based availability checks. |
+| [Browser Assistant](https://github.com/JaswanthCodeHub/browser-assistant) | Chrome extension with a local FastAPI backend for coding practice, screenshot analysis, and SQLite-backed history. |
+
+## Tools I use
+
+- **Languages:** JavaScript, TypeScript, Python, SQL
+- **Backend and data:** Node.js, Express, FastAPI, SQLite
+- **Development:** Git, GitHub, Postman, Render
