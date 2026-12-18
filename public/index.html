@@ -215,6 +215,7 @@ function renderPaper(el,p,interactive=false){
   el.innerHTML=output(p,interactive);
 }
 function update(){
+  $('printout').replaceChildren();
   let d=readForm();
   $('symbol').textContent=units[d.currency]||'';
   $('costCur').textContent='('+d.currency+')';
@@ -256,13 +257,25 @@ function share(){
   '<div class="field"><label for="theLink">Client link</label><textarea id="theLink" rows="3" readonly spellcheck="false"></textarea></div><div class="actionrow">'+btn('copyLink',ico('copy')+'Copy link')+'<a class="ctab" href="'+safe(href)+'" target="_blank" rel="noopener noreferrer">Preview as client</a></div><div id="copyStatus" role="status" class="micro"></div>');
   $('theLink').value=href;
 }
-function printQuote(){
-  const p=viewPacket||packet;if(!p)return;
+function preparePrint(){
+  // Browser shortcuts and the PDF button must use the same current proposal.
+  const reviewing=!$('reader').hidden;
+  const p=reviewing?viewPacket:packet;
+  if(!p){
+    $('printout').textContent=reviewing?'This proposal link is incomplete. Ask the sender for a new link.':'Complete the quote before printing it.';
+    return null;
+  }
   renderPaper($('printout'),p);
   $('printout').insertAdjacentHTML('beforeend','<p class="printline">Please reply with your preferred option before work begins.</p>'+(p.brand?'':'<p class="micro">Prepared with ScopeKite</p>'));
+  return p;
+}
+window.addEventListener('beforeprint',preparePrint);
+function printQuote(){
+  const p=preparePrint();if(!p)return;
   const t=document.title;document.title=p.project+' - Scope change';window.print();document.title=t;
 }
 function route(){
+  $('printout').replaceChildren();
   const h=location.hash;
   if(h.startsWith('#review=')){
     dismiss();$('builder').hidden=true;$('reader').hidden=false;reviewChoice=-1;viewPacket=null;
