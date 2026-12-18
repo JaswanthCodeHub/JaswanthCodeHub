@@ -1,12 +1,14 @@
 # ScopeKite
 
-[Try the free calculator](https://scopekite.onrender.com/?utm_source=github&utm_medium=readme) · [See four worked examples](https://scopekite.onrender.com/examples.html) · [Get Studio](https://scopekite.onrender.com/#studio)
+[Try the free calculator](https://scopekite.onrender.com/?utm_source=github&utm_medium=readme) · [See four worked examples](https://scopekite.onrender.com/examples.html) · [Get Studio](https://scopekite.onrender.com/studio.html)
 
 ![ScopeKite, a change order calculator for freelancers](public/scopekite.jpg)
 
 When a client asks for one more change, offer a price, a trade and a way to keep the original plan.
 
 For example, a portfolio gallery that takes 8 hours at $90 per hour would add $720. Swapping out 4 hours of planned animation reduces that to $360. The client can also defer the gallery at no extra cost this phase.
+
+[Calculate the value of unbilled work](https://scopekite.onrender.com/scope-creep.html) with a second free tool. Enter your number of extra requests, average time and rate to estimate a monthly total.
 
 ## Use it
 
@@ -18,7 +20,7 @@ The calculator runs in the browser. Links include a readable proposal in the URL
 
 ## Studio
 
-The $29 USD single-user edition is a downloadable HTML file with local project history, 12 starting templates, text branding, CSV export and JSON backup. [Request an invoice](https://scopekite.onrender.com/#studio). No subscription.
+The $29 USD single-user edition is a downloadable HTML file with local project history, 12 starting templates, text branding, CSV export and JSON backup. [Request an invoice](https://scopekite.onrender.com/studio.html). No subscription.
 
 ## Development
 
