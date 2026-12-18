@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://scopekite.onrender.com/sitemap.xml
