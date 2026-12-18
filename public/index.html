@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#edf6ff">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Price extra work, calculate a scope swap, and give your client three choices. A free change order calculator for freelancers and small agencies.">
+<title>ScopeKite — Free change order calculator for freelancers</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M3 12 34 1 25 36 16 21Z' fill='%232655ee'/%3E%3Cpath d='M34 1 16 21 9 31 12 18Z' fill='%230c2143'/%3E%3C/svg%3E">
+<meta property="og:title" content="ScopeKite — Quote the extra work">
+<meta property="og:description" content="Set a price and a timeline for the next “one small change”. Let your client choose to add, swap or defer.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://scopekite.onrender.com/"><meta property="og:url" content="https://scopekite.onrender.com/"><meta property="og:image" content="https://scopekite.onrender.com/scopekite.jpg"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ScopeKite","url":"https://scopekite.onrender.com/","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}</script>
+<style>
+*{box-sizing:border-box}html{--ink:#102649;--muted:#526784;--accent:#245bf0;--rule:#dce5f0;--pale:#edf4ff;--sans:"Inter","Segoe UI Variable Text","Segoe UI",Arial,sans-serif;font-family:var(--sans);font-size:100%;color:var(--ink);min-height:100%;background:#f6f9fd}body{margin:0;min-height:100vh;background:radial-gradient(ellipse 65% 410px at 75% 0,#daecff,transparent),linear-gradient(180deg,#e6f3ff 0,#f1f7ff 360px,#f7f9fc 840px);line-height:1.45}*{min-width:0}button,input,textarea,select{font:inherit;color:inherit}button,a,input,textarea,select,summary{outline-offset:4px}*:focus-visible{outline:3px solid #769af2}button,a.ctab{font-size:.925rem;line-height:1.25;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;background:transparent;font-weight:600;padding:0;color:inherit;transition:background-color .15s,color .15s,box-shadow .15s;text-decoration:none}button:disabled{opacity:.5;cursor:not-allowed}button:hover:not(:disabled),.textbtn{color:var(--accent)}a{color:var(--accent);text-underline-offset:3px}button.textbtn{font-size:.9rem;gap:4px}button.textbtn:hover{text-decoration:underline}.ic{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}i[data-i]{display:contents}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.17}h2{font-size:1.28rem;letter-spacing:-.035em;font-weight:660}.wrap{width:min(1136px,91%);margin:0 auto}.nav,.headrow,nav,.previewhead,.formfoot,footer,footer div,.modalhead,.brandrow,.switchrow,.readerhead{display:flex;align-items:center;justify-content:space-between;gap:12px}.nav{height:80px}.logo{display:inline-flex;align-items:center;gap:7px;font-size:1.52rem;letter-spacing:-.058em;font-weight:740;text-decoration:none;color:#0a2145}.logo small{font:600 .8rem var(--sans);letter-spacing:0;background:#fff;padding:4px 8px;border-radius:7px}nav{gap:30px}.navcta,.primary,.secondary,a.ctab{border-radius:10px;padding:12px 17px}.navcta{color:#fff;background:var(--ink);font-size:.9rem}.navcta:hover:not(:disabled){background:#21426d;color:white}.intro{display:flex;align-items:center;min-height:169px;position:relative;padding:24px 0 37px}.copy{position:relative;z-index:1}.intro h1{font-size:clamp(3.1rem,5vw,4.35rem);letter-spacing:-.052em;line-height:1.07;font-weight:650;color:#0d2345}.intro h1 em{color:#2558de;font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.048em;font-size:1.055em}.intro p{font-size:1.125rem;color:#405877;margin-top:13px;letter-spacing:-.016em}.art{width:43%;position:absolute;right:-1%;bottom:12px;pointer-events:none}.workspace{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.17fr);gap:22px;align-items:start}.formpane,.paperpane,.banner{background:white;border:1px solid #d4e0ef;box-shadow:0 5px 14px #102e5c06,0 1px 3px #152d5e05;border-radius:20px}.formpane{padding:26px 27px 22px}.headrow{margin-bottom:21px}.field{display:flex;flex-direction:column;gap:7px}.field label{font-size:.9rem;font-weight:600;letter-spacing:-.01em;color:#233b5c}form{display:grid;gap:17px}input,textarea,select,.inputbox{display:block;font-size:1rem;line-height:1.4;background:#fff;width:100%;border:1px solid #cbd7e6;box-shadow:0 1px 2px #102e5c05;border-radius:9px;padding:11px 13px;transition:box-shadow .17s,border-color .17s;color:#102649}input,select,.inputbox{height:45px}input:focus,textarea:focus,select:focus,.inputbox:focus-within{outline:0;border-color:#4880ff;box-shadow:0 0 0 3px #e7efff}input::placeholder,textarea::placeholder{color:#71849d}input[type=number]{-moz-appearance:textfield;appearance:textfield;font-variant-numeric:tabular-nums}input::-webkit-inner-spin-button,input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}textarea{resize:vertical;min-height:75px}.inputbox{display:flex;gap:6px;align-items:center;padding:0 12px}.inputbox input{border:none;padding:0;box-shadow:none;height:90%}.inputbox span,#costCur{font-size:.9rem;color:var(--muted);font-weight:400}.select{position:relative}.select .ic{position:absolute;top:14px;right:11px;width:16px;height:16px;pointer-events:none}select{appearance:none;padding:0 30px 0 12px;cursor:pointer}.line{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.rategrid{grid-template-columns:1fr 1fr minmax(100px,.82fr)}.swapline{grid-template-columns:minmax(0,1fr) 110px;margin-top:16px}summary{cursor:pointer;display:flex;align-items:center;gap:8px;font-size:.91rem;color:#365277;font-weight:600;list-style:none;padding:4px 0}summary::-webkit-details-marker{display:none}summary i:last-child .ic{margin-left:auto;width:16px}details[open] summary i:last-child .ic{transform:rotate(180deg)}details .line,details .field+.field:not(.line .field){margin-top:12px}.swap,.formfoot,.proform{border-top:1px solid var(--rule);padding-top:18px}.switchrow{cursor:pointer;font-weight:620;font-size:1rem;position:relative}.switchrow input{width:36px;height:22px;opacity:0;position:absolute;right:0;cursor:pointer}.toggle{width:38px;height:22px;background:#b4c2d5;border-radius:15px;display:flex;align-items:center;padding:3px;flex:none}.toggle:after{content:"";background:#fff;width:16px;height:16px;border-radius:50%;box-shadow:0 1px 2px #18366024;transition:transform .14s}.switchrow input:checked+.toggle{background:var(--accent)}.switchrow input:checked+.toggle:after{transform:translateX(16px)}.switchrow input:focus-visible+.toggle{outline:3px solid #81a4fa;outline-offset:4px}.hint,.previewnote,#saved,.formfoot,footer,.micro{font-size:.86rem;line-height:1.5;color:var(--muted)}.hint{margin-top:6px}.formfoot{margin-top:20px;padding-top:15px}.formfoot>span,.previewhead>span,.previewnote{display:flex;align-items:center;gap:7px}.formfoot .ic,.previewnote .ic{width:16px;height:16px}.paperpane{background-color:#e6effd;background-image:radial-gradient(#c5d6f0 .92px,transparent .99px);background-size:14px 14px;padding:20px 26px 18px;border-color:#cddff5}.previewhead{margin-bottom:18px}.previewhead>span{font-size:1rem;letter-spacing:-.02em;font-weight:630}.tabs{display:flex;padding:3px;gap:1px;border-radius:10px;background:#d5e3f5;border:1px solid #ccdaee}.tabs button{font-size:.885rem;color:#455e80;padding:7px 14px;border-radius:7px;font-weight:550}.tabs [aria-pressed=true]{color:#183154;box-shadow:0 1px 3px #273d6530;background:white}
+.paper{--brand:var(--accent);background:#fff;border-radius:12px;border:1px solid #d9e2ef;box-shadow:0 6px 14px #25487d0b,0 1px 4px #25487d0a;padding:27px 30px 25px;overflow-wrap:anywhere}.brandrow{color:var(--brand);font-size:.85rem;font-weight:650;gap:10px}.kicker{font-size:.77rem;font-weight:700;text-transform:uppercase;letter-spacing:.112em;color:var(--brand)}.brandrow .ic{width:21px;height:21px}.paper h2{margin:12px 0 7px;font-size:1.58rem;line-height:1.22;color:#102347;letter-spacing:-.04em}.request{white-space:pre-wrap;color:#455b77;font-size:1rem;line-height:1.5}.totals{margin:21px 0 20px;display:grid;grid-template-columns:1fr 1fr;gap:18px;background:#f3f7fd;padding:17px 20px;border-radius:11px}.totals>div+div{border-left:1px solid #d6e2f2;padding-left:23px}.totals span{font-size:.865rem;color:#48617f;display:block;font-weight:500}.totals b{display:block;font-size:1.85rem;line-height:1.2;letter-spacing:-.05em;margin-top:3px;font-variant-numeric:tabular-nums}.totals>div:first-child b{color:var(--brand)}.totals b small{letter-spacing:-.01em;font-weight:500;font-size:.89rem}.totals b.long{font-size:1.3rem}.options h3{font-size:1rem;font-weight:650;letter-spacing:-.02em;margin-bottom:9px}.opt{display:flex;align-items:flex-start;gap:12px;padding:13px 0;line-height:1.42}.opt+.opt{border-top:1px solid #e7edf4}.opt:last-child{padding-bottom:1px}.glyph{border-radius:50%;background:var(--pale);color:var(--brand);display:grid;place-items:center;width:31px;height:31px;flex:none;margin-top:2px}.glyph .ic{width:17px;height:17px;stroke-width:2}.opt b{display:block;font-size:.965rem;letter-spacing:-.012em}.opt p{font-size:.91rem;color:var(--muted);margin-top:2px}.actions{display:flex;gap:10px;margin:20px 0 0}.actions button{padding:13px 15px;flex:auto;min-height:47px}.actions button:first-child{flex-grow:3}.primary,a.ctab{color:white;background:var(--accent);box-shadow:0 1px 2px #16358820}.secondary{background:#fff;color:#213d61;border:1px solid #ccdaec}.primary:hover:not(:disabled),a.ctab:hover{background:#1448ce;color:white}.secondary:hover:not(:disabled){background:#f5f8ff;border-color:#94aee5}.previewnote{justify-content:center;margin-top:14px;font-size:.83rem;line-height:1.4}.previewnote .ic{flex:none}#message{min-height:404px}#messageBody{white-space:pre-wrap;line-height:1.6;margin-top:15px}.banner{margin:26px auto 0;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px}.banner h2{font-size:1.12rem;margin-bottom:6px}.banner p{color:var(--muted)}.banner button{flex:none}footer.wrap{padding:28px 0 36px;flex-wrap:wrap}footer div{gap:22px;flex-wrap:wrap}footer button,footer a{font-weight:500;font-size:.89rem;color:var(--muted);text-decoration:none}footer a:hover{color:var(--accent)}
+dialog{border:1px solid #d3ddec;background:white;color:var(--ink);padding:26px;border-radius:19px;width:min(500px,92vw);max-height:90dvh;box-shadow:0 20px 100px #10264929}dialog::backdrop{background:#091e3e61;backdrop-filter:blur(4px)}body:has(dialog[open]){overflow:hidden}.modalhead{margin-bottom:18px}.close{border-radius:50%;background:#edf2fb;width:32px;height:32px;flex:none}.modalhead h2{font-size:1.4rem}#modalBody{display:grid;gap:15px}#modalBody p,#modalBody li,.readerhead,.reviewwrap>p{color:#405774}#modalBody ul{margin:0;padding-left:21px}#modalBody li+li{margin-top:8px}.slist{display:grid;gap:9px}.template,button.decision{padding:13px 14px;border:1px solid var(--rule);border-radius:11px;display:block;text-align:left;line-height:1.4;font-size:1rem}.template small,button.decision small{display:block;font-size:.88rem;color:var(--muted);font-weight:400;margin-top:3px}.template:hover,button.decision:hover,button.decision[aria-pressed=true]{background:#eff5ff;border-color:#799ff8;color:var(--accent)}.price{font-weight:660;font-size:2.6rem;letter-spacing:-.06em;line-height:1.1}.price small{font-size:1rem;font-weight:500;color:var(--muted);letter-spacing:0}.actionrow{display:flex;gap:8px;flex-wrap:wrap}.actionrow>*{flex:auto}#modalBody textarea{min-height:96px}#modalBody .micro{font-size:.89rem}#errors,.warn{background:#fff0e8;padding:12px 14px;border-radius:9px;margin-top:12px;color:#983811;font-size:.93rem}#modalBody .warn{color:#983811}.reviewwrap{max-width:696px;width:92%;padding:34px 0 60px;margin:auto}.reviewwrap>.paper{padding:35px}.readerhead{margin:0 0 18px;font-size:.9rem}.reviewwrap>p{margin:18px 0}.reply{margin-top:16px;display:grid;gap:14px}.reply textarea{min-height:132px}.reviewwrap .opt{padding:16px 0}.reviewwrap .opt:last-child{padding-bottom:0}.readerfooter{text-align:center;margin-top:22px}.readerfooter a{font-size:.97rem;font-weight:600}.brandtag{max-width:55%;text-align:right}.savedentry{display:flex;gap:8px}.savedentry .template{flex:1}.savedentry .close{align-self:center}.proform>div{margin-top:12px}.proform input[type=color]{padding:5px;cursor:pointer}.proform .line{grid-template-columns:auto 110px}#toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,18px);padding:12px 20px;background:#112843;color:white;text-align:center;max-width:90vw;width:max-content;font-size:.92rem;font-weight:550;border-radius:12px;pointer-events:none;opacity:0;transition:.2s;z-index:20}#toast.on{opacity:1;transform:translate(-50%,0)}[hidden],#printout,button.mobileTemplates{display:none!important}
+@media(max-width:1100px){.wrap{width:94%}.workspace{gap:16px;grid-template-columns: .92fr 1.08fr}.formpane,.paperpane{padding:20px}.paper{padding:22px}.art{width:40%}.actions button{padding:12px 9px;font-size:.9rem}.intro p{font-size:1rem}.line{gap:9px}.totals{gap:12px;padding:15px}.totals>div+div{padding-left:15px}.totals b{font-size:1.62rem}.tabs button{padding:7px 10px}}
+@media(max-width:910px){.workspace{grid-template-columns:1fr}.wrap{width:min(680px,92%)}.art{width:33%;right:-1%;bottom:39px}.art path[stroke-dasharray]{display:none}.intro h1{font-size:clamp(2.5rem,6vw,3.2rem)}.intro p{max-width:68%;margin-top:10px}.intro{min-height:auto;padding:24px 0 30px}.nav{height:68px}nav{gap:16px}.guide{display:none}.banner{align-items:start;flex-wrap:wrap;padding:20px}.formpane,.paperpane{padding:24px}.actions button{padding:13px;font-size:.95rem}}
+@media(max-width:600px){.wrap{width:92%}.logo{gap:3px;font-size:1.3rem}.logo svg{width:29px;height:32px}.nav{height:62px}.navcta{padding:10px 13px;font-size:.87rem}nav button[data-act=templates]{display:none}button.mobileTemplates{display:inline-flex!important}.intro{padding:14px 0 21px}.intro h1{font-size:clamp(2.25rem,8.7vw,3.1rem);line-height:1.04;max-width:76%}.intro h1 em{display:block}.art{width:53%;right:-3%;top:7px}.intro p{max-width:100%;font-size:1rem;line-height:1.45}.formpane,.paperpane{padding:18px 16px;border-radius:16px}.field{gap:6px}.headrow{margin-bottom:16px}form{gap:14px}.line{gap:8px}.rategrid{grid-template-columns:1fr 1fr minmax(84px,.85fr)}.inputbox{padding:0 9px}.select .ic{right:7px}select{padding:0 21px 0 9px}.field label{font-size:.87rem}.previewhead{margin-bottom:14px}.previewhead>span{font-size:.92rem;gap:5px}.previewhead .ic{display:none}.tabs button{font-size:.82rem;padding:7px 9px}.paper,.reviewwrap>.paper{padding:20px 16px}.totals{padding:14px 12px;gap:8px;margin:16px 0}.totals>div+div{padding-left:11px}.totals b{font-size:1.48rem}.totals span,.totals b small{font-size:.8rem}.paper h2{font-size:1.4rem}.request{font-size:.96rem}.opt{gap:10px}.opt p{font-size:.895rem}.actions{display:grid;grid-template-columns:1fr minmax(90px,auto);gap:9px;margin-top:14px}.actions button:first-child{grid-column:1/-1}.actions button{font-size:.925rem;padding:12px}.previewnote{font-size:.82rem}.previewnote .ic{display:none}.formfoot{font-size:.8rem;gap:6px;flex-wrap:wrap}.banner{gap:16px}.banner button{width:100%}footer.wrap{display:grid;gap:14px}dialog{padding:20px}.reviewwrap{padding-top:18px}.brandrow{flex-wrap:wrap}.brandtag{max-width:100%}.reviewwrap .readerhead{font-size:.84rem}.reviewwrap .readerhead button{font-size:.85rem;padding:10px}.intro p{margin-top:12px}}
+@media(max-width:370px){.formpane,.paperpane{padding:15px 12px}.rategrid{grid-template-columns:1fr 1fr}.rategrid>.field:last-child{grid-column:span 2}.previewhead{align-items:start;flex-direction:column}.totals{grid-template-columns:1fr}.totals>div+div{padding:8px 0 0;border-left:0;border-top:1px solid #d6e2f2}.swapline{grid-template-columns:1fr}.art{right:0;width:50%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{@page{size:auto;margin:16mm}html,body{background:#fff!important;color:#0e2240;height:auto;min-height:0;print-color-adjust:exact;-webkit-print-color-adjust:exact}body>*:not(#printout){display:none!important}#printout{display:block!important;border:0;box-shadow:none;padding:0}#printout h2{font-size:1.7rem}.opt,.totals{break-inside:avoid}.printline{margin-top:25px;padding-top:16px;border-top:1px solid #ccc}.totals{grid-template-columns:1fr 1fr}}
+.opt .des{flex:1}.opt .amt{text-align:right;flex:0 0 auto;max-width:42%;font-variant-numeric:tabular-nums}.opt .amt p{font-size:.85rem}.opt .amt b{font-size:.94rem}.opt p{margin-top:1px}.opt{padding:11px 0}.options h3{margin-bottom:6px}.previewhead .ic{width:19px}.intro .copy{max-width:66%}.art{width:41.5%}
+@media (max-width:1100px){.opt{gap:9px}.opt .glyph{width:27px;height:27px}.opt .amt p{font-size:.8rem}}
+@media (max-width:910px){.art{width:33%}.intro .copy{max-width:100%}}
+@media (max-width:600px){.art{width:55%}.opt .glyph{display:none}.opt .amt{max-width:39%}.opt .amt b{font-size:.895rem}.opt .des p{font-size:.875rem}.previewnote{margin-top:13px;text-align:center}}
+@media print{.opt .glyph{display:grid}.opt .amt b{font-size:1rem}.opt .amt p{font-size:.95rem}.totals>div+div{border-top:0;border-left:1px solid #d6e2f2;padding-left:16px}.opt .des p{font-size:1rem}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.5 2.6C12.3 12.3 12 13 12 14m0 3h.01"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="m10 4 2 6 6 2-6 2-2 6-2-6-6-2 6-2zm8-3v6m-3-3h6m-2 12v5m-2.5-2.5h5"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-tune" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 5v2"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12q10-16 20 0-10 16-20 0Z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M9 15l6-6m-7 2-3 3a4 4 0 0 0 5.7 5.7l3-3m-3.4-9.4 3-3A4 4 0 0 1 19 10l-3 3"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12.5" height="13" rx="2.2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+<symbol id="i-swap" viewBox="0 0 24 24"><path d="m3 8 4-4m-4 4 4 4M3 8h15m3 8-4 4m4-4-4-4m4 4H6"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 5h7l2 3h9v12H3Z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol></defs></svg>
+<div id="builder">
+<header class="wrap nav">
+<a class="logo" href="./" aria-label="ScopeKite home"><svg viewBox="0 0 42 44" width="36" height="39" aria-hidden="true"><path d="M3 13 37 1 26 38 15 23Z" fill="#255eff"/><path d="M3 13 37 1 13 19Z" fill="#4a91ff"/><path d="M37 1 15 23 8 34 13 19Z" fill="#0d244e"/><path d="m8 34 7-11 4 5Z" fill="#9bc2fc"/></svg>ScopeKite</a>
+<nav><button data-act="templates"><i data-i="grid"></i>Templates</button><button data-act="help" class="guide"><i data-i="help"></i>How it works</button><button data-act="studio" class="navcta"><i data-i="spark"></i>Get Studio</button></nav>
+</header>
+<main>
+<div class="wrap intro">
+<div class="copy"><h1>Quote the <em>extra work.</em></h1><p>Give clients a clear price, timeline, and choice for every scope change.</p></div>
+<svg class="art" aria-hidden="true" viewBox="0 0 525 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="wing" x1="0" x2="1" y1=".4" y2=".6"><stop stop-color="#ffb04a"/><stop offset=".55" stop-color="#ff7c34"/><stop offset="1" stop-color="#ff5923"/></linearGradient>
+<linearGradient id="white"><stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".52"/></linearGradient>
+<linearGradient id="aqua" x1="0" x2=".6" y1="0" y2="1"><stop stop-color="#7ac8ff"/><stop offset="1" stop-color="#2a6cff"/></linearGradient>
+</defs>
+<g fill="url(#white)"><path d="M22 104q6-16 24-14 9-25 35-17 29-36 64-11 16 10 18 28 24-5 34 14Z"/><path d="M363 143q11-24 31-20 6-24 31-22 13-25 40-14 22 8 23 34 25-4 34 22Z"/></g>
+<path d="M-7 166C35 124 117 128 157 152S271 198 274 151C278 113 207 113 221 149S315 162 345 88" stroke="#5481bf" stroke-width="1.65" stroke-dasharray="5 6" stroke-linecap="round"/>
+<path d="m203 54q7-1 12 5 2-7 10-10m-37 23q5-1 8 3 2-4 7-6m241-23q8-1 11 6 4-8 12-9" stroke="#6396d3" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(330 71) rotate(29)">
+<path d="M0 73Q-15 91 2 107T-7 148" stroke="#1654c3" stroke-width="2"/>
+<path d="m-6 90-13-6 1 13 12-6 11 4 1-12Z" fill="#ff7741"/><path d="m7 118-12-7-1 12 13-4 10 6 2-12Z" fill="#255fe8"/>
+<path d="M0-68 63-13 0 78-64-13Z" fill="#fff"/>
+<path d="M0-68 63-13 0-19Z" fill="url(#wing)"/>
+<path d="M0-68-64-13 0-19Z" fill="url(#aqua)"/>
+<path d="M0 78-64-13 0-19Z" fill="#2058ed"/><path d="M0 78 63-13 0-19Z" fill="#fffaf0"/>
+<path d="m-64-13 42-4L0 78Z" fill="#1943b9"/><path d="M0 78 22-17 63-13Z" fill="#ff7840"/><path d="M0-68 22-17 0-19Z" fill="#ffd59d"/><path d="M-64-13Q0-26 63-13M0-68V78" stroke="#17397c" stroke-opacity=".38" stroke-width="1.2"/>
+</g></svg>
+</div>
+<div class="wrap workspace">
+<section class="formpane" aria-labelledby="formtitle">
+<div class="headrow"><h2 id="formtitle">Change details</h2><button class="textbtn" data-act="reset"><i data-i="plus"></i>New quote</button></div>
+<form id="form" autocomplete="off" novalidate>
+<div class="field"><label for="project">Project name</label><input id="project" maxlength="70" placeholder="e.g. Willow website" required></div>
+<div class="field"><label for="request">Client request</label><textarea id="request" maxlength="430" rows="2" placeholder="What would the client like to add?" required></textarea></div>
+<div class="line rategrid">
+<div class="field"><label for="hours">Extra hours</label><div class="inputbox"><input type="number" id="hours" step=".01" min=".01" max="100000" inputmode="decimal" required><span>hrs</span></div></div>
+<div class="field"><label for="rate">Hourly rate</label><div class="inputbox"><span id="symbol">$</span><input type="number" id="rate" min=".01" step=".01" max="1000000" inputmode="decimal" required></div></div>
+<div class="field"><label for="currency">Currency</label><div class="select"><select id="currency" aria-label="Currency"></select><i data-i="down"></i></div></div>
+</div>
+<details id="settings"><summary><i data-i="tune"></i>Timing &amp; extra costs<i data-i="down"></i></summary>
+<div class="line"><div class="field"><label for="capacity">Hours per workday</label><input type="number" id="capacity" step=".01" min=".01" max="24" inputmode="decimal" required></div>
+<div class="field"><label for="costs">Fixed costs <span id="costCur"></span></label><input type="number" id="costs" min="0" step=".01" max="1000000" inputmode="decimal" required></div></div>
+<p class="hint">Time rounds up to whole workdays. Fixed costs apply whenever the new work goes ahead.</p></details>
+<div class="swap">
+<label class="switchrow" for="swap"><span>Offer a scope swap</span><input type="checkbox" id="swap" role="switch"><span class="toggle"></span></label>
+<p class="hint" id="swapHint">Let the client replace a planned task to reduce the fee.</p>
+<div class="line swapline" id="swapFields"><div class="field"><label for="swapName">Task to remove</label><input id="swapName" maxlength="120" required placeholder="e.g. Blog migration"></div><div class="field"><label for="credit">Hours saved</label><input type="number" id="credit" step=".01" min=".01" max="100000" required inputmode="decimal"></div></div>
+</div>
+
+</form>
+<p id="errors" role="alert" hidden></p>
+<div class="formfoot"><span id="saved"><i data-i="lock"></i>Saved on this device</span><button data-act="templates" class="textbtn mobileTemplates">Templates</button></div>
+</section>
+<section class="paperpane" aria-label="Client preview">
+<div class="previewhead"><span><i data-i="eye"></i>Client preview</span>
+<div class="tabs"><button data-act="proposal" aria-pressed="true">Proposal</button><button data-act="message" aria-pressed="false">Message</button></div></div>
+<div id="paper" class="paper"></div>
+<div id="message" class="paper" hidden><div class="kicker">Reply to your client</div><p id="messageBody"></p></div>
+<div class="actions"><button data-act="share" class="primary" data-ready><i data-i="link"></i>Share proposal</button><button data-act="copy" class="secondary" data-ready><i data-i="copy"></i>Copy reply</button><button data-act="print" class="secondary" data-ready aria-label="Print or save PDF" title="Print or save PDF"><i data-i="download"></i>PDF</button></div>
+<div class="previewnote"><i data-i="info"></i><span id="note">Only the summary goes to your client. Your rates stay private.</span></div>
+</section>
+</div>
+<section class="wrap banner"><div><h2>Make every proposal yours.</h2><p>Get custom branding, saved projects, and 12 templates in ScopeKite Studio.</p></div><button class="secondary" data-act="studio"><i data-i="spark"></i>Studio · $29 once</button></section>
+</main>
+<footer class="wrap"><span>ScopeKite · Free for freelancers</span><div><button data-act="privacy">Privacy</button><button data-act="help">Guide</button><button data-act="shareApp">Share app</button><a href="examples.html">Worked examples</a></div></footer>
+</div>
+<div class="reviewwrap" id="reader" hidden></div>
+<dialog id="modal" aria-labelledby="modalTitle"><div class="modalhead"><h2 id="modalTitle"></h2><button class="close" data-act="close" aria-label="Close dialog"><i data-i="close"></i></button></div><div id="modalBody"></div></dialog>
+<div id="toast" role="status"></div>
+<div id="printout" class="paper"></div>
+<noscript>This calculator needs JavaScript to calculate fees and prepare proposals.</noscript>
+<script>
+const PRO=false,PUBLIC_URL="https://scopekite.onrender.com/",SALES="22273cm09@gmail.com",CHECKOUT="",TEMPLATES=[["Website refresh","Add a filterable gallery to the portfolio page, including a mobile layout.",8,"Homepage animation",4,"Web design"],["Store launch","Add a gift message field at checkout and show it on the order detail page.",6,"Product badges",2,"E-commerce"],["Brand identity","Create a second logo concept and include one round of revisions.",5,"Social cover art",2,"Brand design"],["Launch video","Cut three vertical clips from the approved film, with burned-in captions.",4.5,"Teaser trailer",2,"Video editing"]];
+const units = {USD:'$',INR:'₹',EUR:'€',GBP:'£',CAD:'CA$',AUD:'A$',NZD:'NZ$',SGD:'S$',AED:'AED',PHP:'₱',ZAR:'R',BRL:'R$',MXN:'MX$',CHF:'CHF'};
+const clean = v => typeof v==='string' ? v.trim() : '';
+function cents(raw,lo,hi){
+  if ((typeof raw!=='string'&&typeof raw!=='number')||!/^\d{1,9}(\.\d{1,2})?$/.test(String(raw))) return null;
+  const n=Math.round(Number(raw)*100);
+  return n>=lo&&n<=hi ? n : null;
+}
+const whole = (n,limit) => Number.isSafeInteger(n)&&n>=0&&n<=limit;
+function estimate(data){
+  const hours=cents(data.hours,1,10000000),rate=cents(data.rate,1,100000000),cap=cents(data.capacity,1,2400),fixed=cents(data.costs,0,100000000);
+  const credit=data.swap?cents(data.credit,1,10000000):0;
+  if(!clean(data.project)||!clean(data.request))throw Error('Add a project name and a request to prepare a proposal.');
+  if(hours===null||rate===null)throw Error('Use positive hours and a positive rate with up to two decimal places. Maximum 100,000 hours and 1,000,000 per hour.');
+  if(cap===null||fixed===null)throw Error('Check timing and extra costs. Use 0.01–24 hours per day and 0–1,000,000 in fixed costs, with up to two decimals.');
+  if(data.swap&&(!clean(data.swapName)||credit===null))throw Error('Name the task to remove and give its hours, or turn off the scope swap.');
+  if(data.swap&&credit>hours)throw Error('Hours saved exceed extra hours. Reduce the swap credit to the extra hours, or agree any remaining credit separately.');
+  const price=h=>Math.round(h*rate/100)+fixed;
+  const days=h=>Math.ceil(h/cap);
+  const p={v:1,project:clean(data.project),request:clean(data.request),currency:data.currency,amount:price(hours),days:days(hours)};
+  if(!p.amount)throw Error('The estimated fee rounds to zero. Enter a fee of at least one cent.');
+  if(data.swap)Object.assign(p,{swapName:clean(data.swapName),swapAmount:price(hours-credit),swapDays:days(hours-credit)});
+  if(clean(data.brand))Object.assign(p,{brand:clean(data.brand),accent:data.accent});
+  return validPacket(p);
+}
+function validPacket(p){
+  const sane=(s,l)=>typeof s==='string'&&s.trim().length&&s.length<=l&&!/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u202a-\u202e\u2066-\u2069]/.test(s);
+  if(!p||p.v!==1||!sane(p.project,70)||!sane(p.request,430)||!Object.hasOwn(units,p.currency)||typeof p.currency!=='string'||!whole(p.amount,10000100000000)||!p.amount||!whole(p.days,10000000)||!p.days||
+     (p.swapName!==undefined&&(!sane(p.swapName,120)||!whole(p.swapAmount,p.amount)||!whole(p.swapDays,p.days)))||
+     (p.brand!==undefined&&(!sane(p.brand,46)||typeof p.accent!=='string'||!/^#[a-fA-F0-9]{6}$/.test(p.accent))))throw Error('Check the proposal text and amounts. Unsupported or hidden characters may need to be removed.');
+  return p;
+}
+function fee(p,n=p.amount){
+  return new Intl.NumberFormat(p.currency==='INR'?'en-IN':'en-US',{style:'currency',currency:p.currency,minimumFractionDigits:n%100?2:0,maximumFractionDigits:2}).format(n/100);
+}
+const delay=d=>d?d+' extra workday'+(d===1?'':'s'):'no extra workdays';
+function options(p){
+  const choices=[['plus','Add the work','Keep all planned tasks.',p.amount,p.days]];
+  if(p.swapName)choices.push(['swap','Swap a task','Replace “'+p.swapName+'” with this request.',p.swapAmount,p.swapDays]);
+  choices.push(['clock','Save for later','Revisit this request next phase.',0,0]);
+  return choices.map(([icon,title,desc,cost,time])=>({icon,title,desc,cost,time,impact:(cost?fee(p,cost)+' '+p.currency+' extra':'No added fee')+' · '+delay(time)}));
+}
+function reply(p){
+  return 'Thanks for the request for '+p.project+'.\n\n“'+p.request+'”\n\nHere are the options for this phase.\n\n'+options(p).map((o,i)=>(i+1)+'. '+o.title+' — '+o.desc+' '+o.impact+'.').join('\n\n')+'\n\nPlease reply with your preferred option before I change the scope or schedule.'+(p.brand?'\n\n'+p.brand:'');
+}
+function encode(p){
+  return btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(p)))).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'');
+}
+function decode(s){
+  if(!/^[\w-]{10,6000}$/.test(s))throw Error('Invalid link');
+  return validPacket(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(atob(s.replaceAll('-','+').replaceAll('_','/')),c=>c.charCodeAt(0)))));
+}
+const $=id=>document.getElementById(id);
+const safe=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ico=i=>'<svg aria-hidden="true" class="ic"><use href="#i-'+i+'"/></svg>';
+document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=ico(e.dataset.i));
+const FIELDS=['project','request','hours','rate','currency','capacity','costs','swap','swapName','credit',...(PRO?['brand','accent']:[])];
+const PREFIX='scopekite.'+(PRO?'studio.':'free.')+'v1.';
+const SITE=location.protocol==='file:'?PUBLIC_URL:location.origin+location.pathname;
+const status=$('saved'),form=$('form'),modal=$('modal'),body=$('modalBody');
+$('currency').innerHTML=Object.keys(units).map(c=>'<option>'+c+'</option>').join('');
+const readForm=()=>Object.fromEntries(FIELDS.map(k=>[k,k==='swap'?$(k).checked:$(k).value]));
+let packet=null,active='proposal',timer=null,viewPacket=null,reviewChoice=-1,current=null;
+function template(n=0){
+  const [project,request,hours,swapName,credit]=TEMPLATES[n];
+  return {project,request,hours,swapName,credit,rate:90,currency:'USD',capacity:6,costs:0,swap:true,brand:'',accent:'#245bf0'};
+}
+function read(key,defaultValue=null){try{return JSON.parse(localStorage.getItem(PREFIX+key))??defaultValue}catch{return defaultValue}}
+function write(key,v){try{localStorage.setItem(PREFIX+key,JSON.stringify(v));return true}catch{return false}}
+function fill(d){
+  for(let k of FIELDS){if(k==='swap')$(k).checked=d[k]===true;else $(k).value=d[k]??''}
+  update();
+}
+function toast(s){clearTimeout(timer);$('toast').textContent=s;$('toast').classList.add('on');timer=setTimeout(()=>$('toast').classList.remove('on'),3000)}
+function dialog(title,html){
+  $('modalTitle').textContent=title;body.innerHTML=html;
+  if(!modal.open)modal.showModal();
+  modal.scrollTop=0;modal.querySelector('.close').focus();
+}
+function dismiss(){if(modal.open)modal.close()}
+function btn(a,t,cl='primary',ix){return '<button class="'+cl+'" data-act="'+a+'"'+(ix!=null?' data-n="'+ix+'"':'')+'>'+t+'</button>'}
+function output(p,interactive=false){
+  const opts=options(p);
+  const badge=p.brand?'<span class="brandtag">'+safe(p.brand)+'</span>':'<svg aria-hidden="true" viewBox="0 0 32 32" height="24" width="24"><path d="m2 10 27-9-9 28-8-11z" fill="#377dff"/><path d="M29 1 12 18l-6 8 4-12Z" fill="#163da5"/></svg>';
+  return '<div class="brandrow"><span class="kicker">Scope change proposal</span>'+badge+'</div><h2>'+safe(p.project)+'</h2><p class="request">'+safe(p.request)+'</p>'+
+  '<div class="totals"><div><span>Added fee ('+p.currency+')</span><b class="'+(fee(p).length>10?'long':'')+'">'+safe(fee(p))+'</b></div><div><span>Timeline impact</span><b>+'+p.days+' <small>workday'+(p.days===1?'':'s')+'</small></b></div></div>'+
+  '<div class="options"><h3>'+(interactive?'Select an option to draft your reply':'Your options')+'</h3>'+
+  opts.map((o,i)=>interactive?'<button class="decision" data-act="choose" data-n="'+i+'" aria-pressed="false" style="width:100%;margin-top:9px">'+safe(o.title)+'<small>'+safe(o.desc)+'</small><small>'+safe(o.impact)+'</small></button>':'<div class="opt"><span class="glyph">'+ico(o.icon)+'</span><div class="des"><b>'+safe(o.title)+'</b><p>'+safe(o.desc)+'</p></div><div class="amt"><b>'+safe(o.cost?fee(p,o.cost):'No extra fee')+'</b><p>'+safe(o.time?'+'+o.time+' workday'+(o.time===1?'':'s'):'No delay')+'</p></div></div>').join('')+'</div>';
+}
+function renderPaper(el,p,interactive=false){
+  el.style.setProperty('--brand',p.brand?p.accent:'#235bea');
+  el.innerHTML=output(p,interactive);
+}
+function update(){
+  let d=readForm();
+  $('symbol').textContent=units[d.currency]||'';
+  $('costCur').textContent='('+d.currency+')';
+  $('swapFields').hidden=!d.swap;
+  $('swapName').disabled=$('credit').disabled=!d.swap;
+  $('swapHint').textContent=d.swap?'Let the client replace a planned task to reduce the fee.':'The client can add the work or save it for later.';
+  const ok=write('draft',d);
+  status.innerHTML=ico('lock')+(ok?'Saved on this device':'Session only · storage unavailable');
+  try{
+    packet=estimate(d);renderPaper($('paper'),packet);
+    $('messageBody').textContent=reply(packet);
+    $('errors').hidden=true;
+    $('note').textContent='Only the summary goes to your client. Your rates stay private.';
+  }catch(e){
+    packet=null;$('errors').textContent=e.message;$('errors').hidden=false;
+    $('paper').innerHTML='<div class="kicker">Scope change proposal</div><h2>Complete your quote</h2><p class="request">'+safe(e.message)+'</p>';
+    $('messageBody').textContent=e.message;
+    $('note').textContent='Your draft stays on this device.';
+  }
+  document.querySelectorAll('[data-ready]').forEach(b=>b.disabled=!packet);
+}
+function chooseTab(a){
+  active=a;
+  $('paper').hidden=a!=='proposal';$('message').hidden=a!=='message';
+  document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.act===a));
+}
+async function copy(text,success,field){
+  try{await navigator.clipboard.writeText(text);if(field&&$(field)){$(field).focus();$(field).select();$('copyStatus').textContent=success}else toast(success)}
+  catch{
+    if(field&&$(field)){$(field).focus();$(field).select();$('copyStatus').textContent='Select and copy the text using your device controls.';return}
+    dialog('Copy text','<p>Automatic copying is unavailable. Copy the selected text.</p><textarea id="manual" readonly rows="8"></textarea>');
+    $('manual').value=text;$('manual').focus();$('manual').select();
+  }
+}
+function share(){
+  const href=SITE+'#review='+encode(packet);
+  dialog('Share proposal','<p>Send this link to your client. They can compare the options and copy a reply back to you.</p>'+
+  '<p class="micro">Anyone with the link can read or edit its contents. It includes the client-facing proposal in the URL. Avoid sensitive details. Use a PDF for confidential work or chat apps that shorten long links.</p>'+
+  '<div class="field"><label for="theLink">Client link</label><textarea id="theLink" rows="3" readonly spellcheck="false"></textarea></div><div class="actionrow">'+btn('copyLink',ico('copy')+'Copy link')+'<a class="ctab" href="'+safe(href)+'" target="_blank" rel="noopener noreferrer">Preview as client</a></div><div id="copyStatus" role="status" class="micro"></div>');
+  $('theLink').value=href;
+}
+function printQuote(){
+  const p=viewPacket||packet;if(!p)return;
+  renderPaper($('printout'),p);
+  $('printout').insertAdjacentHTML('beforeend','<p class="printline">Please reply with your preferred option before work begins.</p>'+(p.brand?'':'<p class="micro">Prepared with ScopeKite</p>'));
+  const t=document.title;document.title=p.project+' - Scope change';window.print();document.title=t;
+}
+function route(){
+  const h=location.hash;
+  if(h.startsWith('#review=')){
+    dismiss();$('builder').hidden=true;$('reader').hidden=false;reviewChoice=-1;viewPacket=null;
+    try{
+      viewPacket=decode(h.slice(8));
+      $('reader').innerHTML='<div class="readerhead"><strong>Proposal review</strong>'+btn('print',ico('download')+'Print / PDF','secondary')+'</div><div class="paper" id="reviewPaper"></div><section class="reply paper" id="replyPanel" hidden><h2>Your reply</h2><textarea id="replyText" aria-label="Your reply" rows="4" maxlength="2400"></textarea><p class="micro">Copy and send this back to the person who shared the quote. Your selection stays here until you send it.</p>'+btn('copyDecision',ico('copy')+'Copy decision')+'</section><p class="micro">This proposal comes from the link you opened. Confirm the sender and terms separately. This page does not sign or submit anything.</p><div class="readerfooter"><a href="'+safe(SITE)+'">Create your own proposal with ScopeKite</a></div>';
+      renderPaper($('reviewPaper'),viewPacket,true);
+    }catch{
+      $('reader').innerHTML='<div class="paper"><h2>We can’t open this proposal</h2><p>The link may be incomplete. Ask the sender for a fresh link or PDF.</p><br><a href="'+safe(SITE)+'">Open ScopeKite</a></div>';
+    }
+  }else{
+    $('reader').hidden=true;$('builder').hidden=false;viewPacket=null;
+    if(h==='#studio')studio();
+  }
+}
+function choose(n){
+  if(!viewPacket)return;
+  const opt=options(viewPacket)[n];if(!opt)return;
+  reviewChoice=n;
+  document.querySelectorAll('.decision').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.n)===n));
+  $('replyPanel').hidden=false;
+  $('replyText').value='For '+viewPacket.project+', I choose “'+opt.title+'” for the request “'+viewPacket.request+'”. '+opt.desc+' '+opt.impact+'. Please confirm the schedule.';
+  $('replyPanel').scrollIntoView({block:'nearest'});
+}
+function templates(){
+  dialog('Start from a template','<p>Pick an example and edit it to fit. This replaces the current request, project and swap. Your rate, currency and daily hours stay the same.</p><div class="slist">'+TEMPLATES.map((t,i)=>btn('useTemplate',safe(t[5])+'<small>'+safe(t[1])+'</small>','template',i)).join('')+'</div>'+(PRO?'':btn('studio','Explore all 12 in Studio','secondary')));
+}
+function help(){
+  dialog('How it works','<p><b>1. Describe the change.</b> Replace the example with the client’s request. Enter extra hours and your rate. Choosing a currency changes the unit without converting prices.</p><p><b>2. Compare trade-offs.</b> The full fee is hours × rate plus fixed costs. Swap hours reduce labor only. Extra workdays equal remaining hours divided by your available daily hours, rounded up.</p><p><b>3. Send a proposal.</b> Copy a message, create a link or choose PDF and select “Save as PDF” in the print dialog. Ask the client to reply in writing. ScopeKite doesn’t collect their decision or sign for them.</p><p class="micro">Quotes exclude taxes. Check estimates against the project agreement. Template amounts are examples.</p>'+btn('templates','Choose a template','secondary'));
+}
+function privacy(){
+  dialog('Privacy & drafts','<p>Quotes are calculated in your browser. The active draft'+(PRO?' and saved projects':'')+' stay in local storage when available. Anyone using this browser profile may see them. Clearing site data removes them.</p><p>A shared proposal contains readable data in the part of the link after #. It excludes your rate and time inputs. Anyone with a copy can read or change the proposal. Links cannot be revoked here.</p><p>ScopeKite uses no tracking scripts. The host may record ordinary web requests. Email opens your own email app and is sent only when you send it.</p>'+btn('clear','Clear current draft','secondary'));
+}
+
+function studio(){
+  const msg='Hello, I’d like to request a US$29 invoice for one ScopeKite Studio license. Please confirm payment options and delivery details.';
+  const contact='mailto:'+SALES+'?subject='+encodeURIComponent('ScopeKite Studio invoice request — US$29')+'&body='+encodeURIComponent(msg);
+  dialog('ScopeKite Studio','<div class="price">$29 <small>USD · one-time purchase</small></div><p>For freelancers who quote repeat work. Get one downloadable HTML file that runs offline in your browser.</p><ul><li>Put your studio name and color on proposals.</li><li>Save and reopen multiple projects on one browser.</li><li>Start with 12 templates across design, development and creative work.</li><li>Export a CSV register and back up your projects as JSON.</li></ul><p class="micro">One user. No subscription. Keep the file and back up your work separately.</p>'+(CHECKOUT?'<a class="ctab" rel="noopener noreferrer" href="'+safe(CHECKOUT)+'">Buy Studio · US$29</a>':'<a class="ctab" id="inquire" href="'+safe(contact)+'">'+ico('mail')+'Request an invoice</a><p class="micro">Opens your email app. No payment is taken here. Payment details are confirmed by email. The file is delivered by email after payment is verified.</p>')+'<p class="micro">Questions or no email app? <a href="mailto:'+safe(SALES)+'">'+safe(SALES)+'</a></p>'+btn('emailCopy','Copy contact email','secondary')+'<input readonly aria-label="Studio contact email" id="contactField" value="'+safe(SALES)+'" hidden><div id="copyStatus" role="status" class="micro"></div>');
+}
+
+
+function startOver(clearEverything){
+  const old=readForm();dismiss();current=null;
+  const d={...template(),...(!clearEverything?{rate:old.rate,currency:old.currency,capacity:old.capacity,brand:old.brand,accent:old.accent}:{}),project:'',request:'',hours:'',costs:'0',swap:false,swapName:'',credit:''};
+  fill(d);
+  if(clearEverything){try{localStorage.removeItem(PREFIX+'draft');status.innerHTML=ico('lock')+'Draft cleared'}catch{}}
+  $('settings').open=false;chooseTab('proposal');$('project').focus();toast(clearEverything?'Draft cleared':'Ready for a new quote');
+}
+const handlers={
+ close:dismiss,proposal:()=>chooseTab('proposal'),message:()=>chooseTab('message'),
+ share,print:printQuote,templates,help,privacy,studio,choose,
+ copy:()=>packet&&copy(reply(packet),'Reply copied'),
+ copyDecision:()=>copy($('replyText').value,'Decision copied. Send it back to the proposer.'),
+ copyLink:()=>copy($('theLink').value,'Client link copied','theLink'),
+ shareApp:()=>copy(SITE,'App link copied without your draft'),
+ reset:()=>dialog('Start a new quote?','<p>This replaces your current draft. Your hourly rate, currency, daily capacity and any brand settings stay in place.</p>'+btn('newConfirmed','Start new quote')+btn('close','Keep editing','secondary')),
+ newConfirmed:()=>startOver(false),
+ clear:()=>dialog('Clear this draft?','<p>The current quote and its preferences will be removed from this browser. Saved Studio projects are separate.</p>'+btn('clearConfirmed','Clear draft')+btn('close','Cancel','secondary')),
+ clearConfirmed:()=>startOver(true),
+ useTemplate:n=>{
+   if(!TEMPLATES[n])return;
+   const d=readForm();current=null;
+   fill({...template(n),currency:d.currency,rate:d.rate||90,capacity:d.capacity||6,brand:d.brand,accent:d.accent});
+   dismiss();chooseTab('proposal');$('project').focus();toast(TEMPLATES[n][5]+' template loaded');
+ }
+};
+handlers.emailCopy=()=>{$('contactField').hidden=false;copy(SALES,'Email address copied','contactField')};
+document.addEventListener('click',e=>{
+  const el=e.target.closest('[data-act]');if(!el||el.disabled)return;
+  e.preventDefault();if(Object.hasOwn(handlers,el.dataset.act))handlers[el.dataset.act](Number(el.dataset.n));
+});
+modal.addEventListener('click',e=>{if(e.target===modal&&e.clientX!==0){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dismiss()}});
+form.addEventListener('submit',e=>e.preventDefault());
+form.addEventListener('input',update);form.addEventListener('change',update);
+window.addEventListener('hashchange',route);
+const initial=read('draft');
+const query=new URLSearchParams(location.search);
+const index=query.has('example')?Number(query.get('example')):null;
+const hasExample=Number.isInteger(index)&&index>=0&&index<TEMPLATES.length;
+if(location.hash.startsWith('#review=')){
+   route();
+   window.addEventListener('hashchange',function init(){if(!location.hash.startsWith('#review=')){fill(read('draft')||template());window.removeEventListener('hashchange',init)}});
+}else{
+  fill(initial&&typeof initial==='object'?initial:template(hasExample?index:0));
+  route();
+  if(initial&&hasExample)dialog('Open this example?','<p>Using the example replaces the current draft. Keep editing to preserve it.</p>'+btn('useTemplate','Load example','primary',index)+btn('close','Keep editing','secondary'));
+}
+
+</script>
+</body></html>

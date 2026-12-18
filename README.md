@@ -1,19 +1,27 @@
-# Vemuri Jaswanth
+# ScopeKite
 
-**Computer Science & Engineering student | Backend development and browser tools**
+[Try the free calculator](https://scopekite.onrender.com/?utm_source=github&utm_medium=readme) · [See four worked examples](https://scopekite.onrender.com/examples.html) · [Get Studio](https://scopekite.onrender.com/#studio)
 
-I build REST APIs with Node.js, Express, and SQLite. My recent projects cover JWT authentication, SQL joins, and browser tools backed by Python.
+![ScopeKite, a change order calculator for freelancers](public/scopekite.jpg)
 
-## Featured projects
+When a client asks for one more change, offer a price, a trade and a way to keep the original plan.
 
-| Project | What it does |
-| --- | --- |
-| [Backend Development Lab](https://github.com/JaswanthCodeHub/backend_lab) | Coursework focused on Express APIs and relational databases. [Lab 04](https://github.com/JaswanthCodeHub/backend_lab/tree/main/lab-04) implements registration and login with bcrypt password hashing and JWTs. |
-| [CostumeCloset Theatre](https://github.com/JaswanthCodeHub/CostumeClosetTheatre) | Team project that manages actors, costumes, and hire records. The API supports costume search and date-based availability checks. |
-| [Browser Assistant](https://github.com/JaswanthCodeHub/browser-assistant) | Chrome extension with a local FastAPI backend for coding practice, screenshot analysis, and SQLite-backed history. |
+For example, a portfolio gallery that takes 8 hours at $90 per hour would add $720. Swapping out 4 hours of planned animation reduces that to $360. The client can also defer the gallery at no extra cost this phase.
 
-## Tools I use
+## Use it
 
-- **Languages:** JavaScript, TypeScript, Python, SQL
-- **Backend and data:** Node.js, Express, FastAPI, SQLite
-- **Development:** Git, GitHub, Postman, Render
+1. Describe the request and enter time, rate, currency and daily availability.
+2. Offer a swap if an existing task can be removed. Adjust any fixed costs.
+3. Copy a reply, print the proposal or send a client link. Ask for a written reply.
+
+The calculator runs in the browser. Links include a readable proposal in the URL fragment. The requester can edit it. Verify the details before proceeding. Rates and hours are excluded from the shared data. The client page drafts a reply and does not record acceptance.
+
+## Studio
+
+The $29 USD single-user edition is a downloadable HTML file with local project history, 12 starting templates, text branding, CSV export and JSON backup. [Request an invoice](https://scopekite.onrender.com/#studio). No subscription.
+
+## Development
+
+Open `public/index.html` in a current browser. Run `node build.cjs` with Node 22 to validate the bundled pricing logic and static files. Publish only `public/`. The Studio download is kept separate.
+
+The examples are illustrative. Verify fees and timelines against your own agreement.
