@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="scopekite-release" content="1.1">
 <meta name="theme-color" content="#edf6ff">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="Price extra work, calculate a scope swap, and give your client three choices. A free change order calculator for freelancers and small agencies.">
@@ -199,6 +200,7 @@ function dialog(title,html){
   modal.scrollTop=0;modal.querySelector('.close').focus();
 }
 function dismiss(){if(modal.open)modal.close()}
+modal.addEventListener('close',()=>{if(location.hash==='#studio')history.replaceState(null,'',location.pathname+location.search)});
 function btn(a,t,cl='primary',ix){return '<button class="'+cl+'" data-act="'+a+'"'+(ix!=null?' data-n="'+ix+'"':'')+'>'+t+'</button>'}
 function output(p,interactive=false){
   const opts=options(p);
@@ -315,7 +317,12 @@ const handlers={
  copy:()=>packet&&copy(reply(packet),'Reply copied'),
  copyDecision:()=>copy($('replyText').value,'Decision copied. Send it back to the proposer.'),
  copyLink:()=>copy($('theLink').value,'Client link copied','theLink'),
- shareApp:()=>copy(SITE,'App link copied without your draft'),
+ shareApp:()=>{
+    const plain=SITE+'?utm_source=referral';
+    dialog('Share ScopeKite','<p>Share the free calculator without including any client or quote details.</p><div class="field"><label for="appLink">Public app link</label><input id="appLink" readonly value="'+safe(plain)+'"></div><div class="actionrow">'+btn('copyApp',ico('copy')+'Copy app link')+(navigator.share?btn('nativeShare','Share…','secondary'):'')+'</div><p id="copyStatus" class="micro" role="status"></p>');
+  },
+  copyApp:()=>copy($('appLink').value,'App link copied','appLink'),
+  nativeShare:async()=>{try{await navigator.share({title:'ScopeKite',text:'A free calculator to quote extra client work and compare scope swaps.',url:$('appLink').value})}catch(e){if(e.name!=='AbortError')$('copyStatus').textContent='Try copying the link instead.'}},
  reset:()=>dialog('Start a new quote?','<p>This replaces your current draft. Your hourly rate, currency, daily capacity and any brand settings stay in place.</p>'+btn('newConfirmed','Start new quote')+btn('close','Keep editing','secondary')),
  newConfirmed:()=>startOver(false),
  clear:()=>dialog('Clear this draft?','<p>The current quote and its preferences will be removed from this browser. Saved Studio projects are separate.</p>'+btn('clearConfirmed','Clear draft')+btn('close','Cancel','secondary')),
