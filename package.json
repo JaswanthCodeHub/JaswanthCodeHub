@@ -1,0 +1,9 @@
+{
+  "name": "pairtrail",
+  "version": "0.1.0",
+  "description": "Find files that usually change together in Git",
+  "license": "MIT",
+  "bin": {"pairtrail": "./pairtrail.mjs"},
+  "engines": {"node": ">=20"},
+  "scripts": {"test": "node --test"}
+}

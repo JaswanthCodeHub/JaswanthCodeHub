@@ -1,31 +1,57 @@
-# ScopeKite
+# Pairtrail
 
-[Try the free calculator](https://scopekite.onrender.com/?utm_source=github&utm_medium=readme) · [See four worked examples](https://scopekite.onrender.com/examples.html) · [Get Studio](https://scopekite.onrender.com/studio.html)
+**Find the test, migration, or doc you might have missed before you commit.**
 
-![ScopeKite, a change order calculator for freelancers](public/scopekite.jpg)
+Pairtrail reads local Git history and shows which files usually change together. Stage your edits and it filters out everything already in the index. No install, network requests, or API keys.
 
-When a client asks for one more change, offer a price, a trade and a way to keep the original plan.
+## Try it in 30 seconds
 
-For example, a portfolio gallery that takes 8 hours at $90 per hour would add $720. Swapping out 4 hours of planned animation reduces that to $360. The client can also defer the gallery at no extra cost this phase.
+Requires Git and Node.js 20 or newer. No npm install step.
 
-[Calculate the value of unbilled work](https://scopekite.onrender.com/scope-creep.html) with a second free tool. Enter your number of extra requests, average time and rate to estimate a monthly total.
+```sh
+git clone --depth 1 --single-branch --branch pairtrail https://github.com/JaswanthCodeHub/JaswanthCodeHub.git pairtrail
+cd pairtrail
+node pairtrail.mjs --demo --file src/cart.ts
+```
 
-[Watch a 20-second worked example](https://scopekite.onrender.com/studio.html#demo)
+```text
+Pairtrail / Demo / 24 commits / 7 files / 0 large commits skipped
+92%  11/12  "src/cart.ts" → "tests/cart.spec.ts"
+50%  6/12  "src/cart.ts" → "src/tax.ts"
+33%  4/12  "src/cart.ts" → "docs/checkout.md"
+25%  3/12  "src/cart.ts" → "api/orders.ts"
+```
 
-## Use it
+In the synthetic demo, 11 of 12 changes to the cart included a test update. If you edited the cart today, start by checking that test.
 
-1. Describe the request and enter time, rate, currency and daily availability.
-2. Offer a swap if an existing task can be removed. Adjust any fixed costs.
-3. Copy a reply, print the proposal or send a client link. Ask for a written reply.
+Open [demo.html](demo.html) locally to filter and sort the sample data. To regenerate it under a new name, run `node pairtrail.mjs --demo --html sample.html`.
 
-The calculator runs in the browser. Links include a readable proposal in the URL fragment. The requester can edit it. Verify the details before proceeding. Rates and hours are excluded from the shared data. The client page drafts a reply and does not record acceptance.
+## Review your own changes
 
-## Studio
+Replace `../my-app` with the path to a Git checkout with commit history.
 
-The $29 USD single-user edition is a downloadable HTML file with local project history, 12 starting templates, text branding, CSV export and JSON backup. [Request an invoice](https://scopekite.onrender.com/studio.html). No subscription.
+| Goal | Command |
+| --- | --- |
+| Find companions missing from staged changes | `node pairtrail.mjs ../my-app --staged` |
+| Inspect a file from the repository root | `node pairtrail.mjs ../my-app --file src/cart.ts` |
+| Explore a larger history in a browser | `node pairtrail.mjs ../my-app --limit 1000 --html review.html` |
+| Export all qualifying pairs | `node pairtrail.mjs ../my-app --min 2 --json` |
 
-## Development
+The terminal shows the top 15 results. HTML and JSON include all matches. HTML output uses a new filename in your current directory. Reports include file paths, so review them before sharing. Pairtrail never stages files or changes history.
 
-Open `public/index.html` in a current browser. Run `node build.cjs` with Node 22 to validate the bundled pricing logic and static files. Publish only `public/`. The Studio download is kept separate.
+## How to read the score
 
-The examples are illustrative. Verify fees and timelines against your own agreement.
+- Count the latest 500 non-merge commits reachable from HEAD. Skip empty changes and commits touching more than 40 paths.
+- For each pair, divide shared commits by commits touching the first file, including solo edits. By default a pair needs three shared commits.
+- With no focus, show each pair once with the less frequently touched file first. With `--file` or `--staged`, the selected file comes first. Staged mode excludes pairs where both files are staged.
+- Sort by percentage, then shared count. A 3/3 match ranks above 90/100. Use **Most shared commits** in the report to prioritize more evidence.
+
+Historical patterns can reflect formatting, generated files, or team habits. Use them as review prompts. Renames count as separate paths. Shallow clones have less evidence. Untracked and unstaged files are outside the staged set. Use UTF-8 paths and forward slashes. Reduce `--limit` if Git output exceeds 64 MiB or the pair map reaches 500,000 entries.
+
+## Contribute
+
+Run `node --test` from the project directory. Tests use a disposable Git repository. Keep changes dependency-free and add a regression test for new behavior. For a bug report, include Node and Git versions, a synthetic example, and expected output. Keep private repository paths out of public issues.
+
+Good first contributions include an opt-in path exclusion filter and a minimum sample size for the first file. Target the **pairtrail** branch for pull requests.
+
+[MIT license](LICENSE) · Maintained by [JaswanthCodeHub](https://github.com/JaswanthCodeHub)
