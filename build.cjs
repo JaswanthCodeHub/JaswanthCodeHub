@@ -20,27 +20,48 @@ assert(fs.statSync('public/scopekite.jpg').size > 10000);
 console.log('Free edition, pricing, scope swaps and public assets checked.');
 
 
-if(process.env.RENDER_EXTERNAL_URL && address==='https://scopekite.onrender.com/'){
-  const probe = async (path,needle) => {
-    const res=await fetch(new URL(path,address),{redirect:'error',signal:AbortSignal.timeout(12000)});
-    const text=await res.text(),ok=res.ok && text.includes(needle);
-    console.log('PUBLIC_CHECK',path.endsWith('.txt')?'verification file':(path||'/'),res.status,ok?'matched':'missing');
-    if(!ok)throw new Error('Site check failed');
-    return text;
-  };
-  async function launch(){
-    const pages=[['','ScopeKite'],['examples.html','Four ways to quote'],['studio.html','ScopeKite Studio'],['scope-creep.html','Free scope creep calculator']];
-    const checks=await Promise.all(pages.map(([p,n])=>probe(p,n)));
-    if(checks[0].includes('name="scopekite-release"'))return;
-    // One launch notification for these four public pages after their first deployment.
-    // No visitor information, drafts, query strings or user-supplied URLs are submitted.
-    const key='7c3d98e126b4410fb06c412e03fccee5';
-    const manifest=await probe('sitemap.xml','studio.html');
-    const proof=await probe(key+'.txt',key);
-    if(proof.trim()!==key || !pages.every(([path])=>manifest.includes('<loc>'+address+path+'</loc>')))throw Error('Release metadata mismatch');
-    const payload={host:new URL(address).hostname,key,keyLocation:address+key+'.txt',urlList:pages.map(([path])=>address+path)};
-    const result=await fetch('https://api.indexnow.org/indexnow',{method:'POST',redirect:'error',headers:{'Content-Type':'application/json; charset=utf-8'},body:JSON.stringify(payload),signal:AbortSignal.timeout(15000)});
-    console.log('INDEX_NOTICE',result.status,'URLs',payload.urlList.length);
+assert(fs.statSync('public/demo.mp4').size>100000);
+
+// Supply only a verified, reusable ScopeKite Studio public checkout URL.
+// No private payment credentials are used by this static project.
+function setCheckout(link,main,offer){
+  if(!link)return {main,offer};
+  const url=new URL(link);
+  const hosts=new Set(['buy.stripe.com','pages.razorpay.com']);
+  if(url.protocol!=='https:'||!hosts.has(url.hostname)||url.username||url.password||url.port||url.hash||url.search||
+    !/^\/[a-zA-Z0-9_-]+(?:\/[a-zA-Z0-9_-]+)*\/?$/.test(url.pathname)||/test_|sandbox|demo-checkout/i.test(url.pathname)){
+     throw Error('Use a public Stripe or Razorpay live checkout without credentials or parameters.');
   }
-  launch().catch(e=>console.log('PUBLIC_CHECK or INDEX_NOTICE skipped',e.name,e.message.slice(0,90)));
+  assert(main.includes('CHECKOUT=""'));
+  main=main.replace('CHECKOUT=""','CHECKOUT='+JSON.stringify(url.href));
+  offer=offer.replace(/id="order" href="mailto:[^"]+">Request an invoice<\/a>/,'id="order" href="'+url.href+'" rel="noopener noreferrer">Buy Studio · US$29</a>')
+    .replace('Opens your email app. No payment is taken here.','Pay on the provider’s checkout. Delivery follows verified payment.')
+    .replace('Request the invoice by email. Confirm the amount and payment method before paying.','Confirm the amount and merchant on the hosted payment page before paying.');
+  assert(offer.includes('id="order" href="'+url.href+'"'));
+  return {main,offer};
+}
+const testMain='CHECKOUT=""',testOffer='<a id="order" href="mailto:example">Request an invoice</a>';
+assert.equal(setCheckout('',testMain,testOffer).offer,testOffer);
+for(const bad of ['http://buy.stripe.com/abc','https://buy.stripe.com/test_123','https://bad.example/abc','https://buy.stripe.com:8080/demo','https://buy.stripe.com@bad.example/x','https://pages.razorpay.com/x?token=q','https://buy.stripe.com/']){
+  assert.throws(()=>setCheckout(bad,testMain,testOffer));
+}
+for(const u of ['https://buy.stripe.com/SampleForUnitTest','https://pages.razorpay.com/SampleForUnitTest']){
+  const result=setCheckout(u,testMain,testOffer);assert(result.main.includes(u)&&result.offer.includes(u));
+}
+const configuration=(process.env.SCOPEKITE_CHECKOUT_URL||'').trim();
+if(configuration){
+  const main=fs.readFileSync('public/index.html','utf8'),offer=fs.readFileSync('public/studio.html','utf8');
+  const output=setCheckout(configuration,main,offer);
+  fs.writeFileSync('public/index.html',output.main);fs.writeFileSync('public/studio.html',output.offer);
+}
+
+if(process.env.RENDER_EXTERNAL_URL && address==='https://scopekite.onrender.com/'){
+    // The current public release stays available during deployment of new changes.
+    // Log mismatches for review without preventing a build from repairing the old version.
+    const paths=[['','ScopeKite'],['examples.html','Four ways to quote'],['studio.html','ScopeKite Studio'],['scope-creep.html','Free scope creep calculator']];
+    Promise.all(paths.map(async ([path,marker])=>{
+      const response=await fetch(new URL(path,address),{signal:AbortSignal.timeout(10000),redirect:'error'});
+      const matched=response.ok && (await response.text()).includes(marker);
+      console.log('PUBLIC_CHECK',path || '/',response.status,matched?'matched':'missing');
+    })).catch(e=>console.log('PUBLIC_CHECK unavailable',e.name));
 }

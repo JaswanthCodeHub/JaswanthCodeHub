@@ -10,6 +10,8 @@ For example, a portfolio gallery that takes 8 hours at $90 per hour would add $7
 
 [Calculate the value of unbilled work](https://scopekite.onrender.com/scope-creep.html) with a second free tool. Enter your number of extra requests, average time and rate to estimate a monthly total.
 
+[Watch a 20-second worked example](https://scopekite.onrender.com/studio.html#demo)
+
 ## Use it
 
 1. Describe the request and enter time, rate, currency and daily availability.
